@@ -1,1 +1,1 @@
-Welcome to the .emacs.d wiki!
+# Welcome to the .emacs.d wiki!
